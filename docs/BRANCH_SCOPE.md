@@ -1,4 +1,14 @@
 
+# Branch scope: maintenance
+
+This branch is the maintenance documentation branch.
+
+Primary documents for this branch:
+
+- [maintenance/TROUBLESHOOTING.md](maintenance/TROUBLESHOOTING.md)
+- [maintenance/KNOWN_ISSUES.md](maintenance/KNOWN_ISSUES.md)
+
+
 # Branch scope: backend
 
 This branch is the backend documentation branch.
@@ -19,6 +29,7 @@ Primary documents for this branch:
 
 - [README.md](README.md)
 - [DOCUMENTATION_COMPLETION_REPORT.md](DOCUMENTATION_COMPLETION_REPORT.md)
+
 
 
 The full documentation package is also present so cross-references remain valid. The complete set is on `main` and `cursor/docs-complete-1d53`.
