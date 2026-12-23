@@ -1,24 +1,32 @@
-# GuardMint
+# Welcome to your Lovable project
 
-GuardMint is an audit-only workbench for reviewing the access granted to AI agents and service identities. This repository holds the analysed source and the technical documentation package.
+This project was built with [Lovable](https://lovable.dev).
 
-The public `guardmint_full_project` repository was empty when this package was produced. The implementation lives in two applications, copied here without changing their behaviour:
+## Build with Lovable
 
-| Directory | Application | Source repository |
-|-----------|-------------|-------------------|
-| `frontend/` | TanStack Start web application (marketing site and signed-in workbench) | `Guardmint_Frontend` |
-| `backend/` | NestJS API, PostgreSQL schema, evidence storage, and read-only connectors | `Guardmint_Backend` |
-| `docs/` | Technical documentation | Written from the source in this repository |
+Open your project in the [Lovable editor](https://lovable.dev) and keep building.
 
-There is no separate admin application. Organization administration is the Settings area of the signed-in workbench, gated by the `admin` role.
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
+- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
 
-## Documentation
+## Development
 
-Start at [docs/README.md](docs/README.md).
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
-## Local run
+```sh
+git clone <this-repository-url>
+cd <repository-name>
+npm i
+cp .env.example .env
+npm run dev
+```
 
-1. Start PostgreSQL and the API from `backend/` (see [docs/backend/BACKEND_SETUP_GUIDE.md](docs/backend/BACKEND_SETUP_GUIDE.md)).
-2. Start the web application from `frontend/` with `VITE_API_URL` pointing at the API (see [docs/frontend/FRONTEND_SETUP_GUIDE.md](docs/frontend/FRONTEND_SETUP_GUIDE.md)).
+Start the GuardMint Node API first and set `VITE_API_URL` to that server (default `http://127.0.0.1:3001`).
 
-Do not commit real credentials. Environment variable names are listed in the setup guides. Secret values are never documented.
+## Built with
+
+- TanStack Start
+- TypeScript
+- React
+- Tailwind CSS
